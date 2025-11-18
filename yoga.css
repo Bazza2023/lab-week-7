@@ -1,0 +1,270 @@
+html {background-color: white}
+
+body {
+font-family: sans-serif, Arial;
+color: #3F2860;
+background-color: #EFF4F7;
+font-size: 16px;
+line-height: 1.5;
+}
+
+header{
+color: #000000;
+background-color:#bab0a0;
+text-align: center;
+height: 100px;
+}
+
+h1 > header {
+    padding-top: 16px;
+    line-height: 200%;
+}
+
+.main-nav ul {
+    list-style-type: none;
+    text-align: center;
+    padding: 8px;
+    height: 100px;
+}
+
+.main-nav ul li {  
+    display: inline;
+    padding: 25px;
+}
+
+nav ul li a{
+text-decoration: none;
+padding: 5px;
+}
+
+li a:hover {
+    color: #fff;
+    background-color: #7f869a;
+}
+
+li a:visited {
+    color: #003366;
+}
+
+main {
+    margin-top: auto;
+    margin-bottom: auto;
+    margin-left: 20%;
+    margin-right: 20%;
+    padding: 16px;
+    border: 2px solid #a6a0ba;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+section {
+    margin-top: 10px;
+    margin-bottom: 10px;
+    margin-left: auto;
+    margin-right: auto;
+    background-color: #e4d8c5;
+    overflow: hidden;
+}
+
+.services{
+    float: left;
+    width: 47%;
+    height: 450px;
+    background-color: white;
+    padding-top: 24px;
+    padding-bottom: 24px;
+    padding-left: 11px;
+    padding-right: 11px;
+    margin-top: 2%;
+    margin-right: auto;
+    margin-bottom: 20px;
+    margin-left: 15px;
+    border-radius: 20px;
+    box-sizing: border-box;
+}
+
+.services img{
+display: block;
+margin-left: auto;
+margin-right: auto;
+width: 70%;
+}
+ 
+.btn{
+    background-color: #B8195A;
+    color: #fff;
+    padding-top: 6px;
+    padding-bottom: 6px;
+    padding-left: 10px;
+    padding-right: 10px;
+    font-weight: 700;
+    font-size: 16px;
+    border: 2px solid #B8195A;
+    text-transform: uppercase;
+    border-radius: 10px;
+    cursor: pointer;
+ }
+ p:has(.btn){
+    text-align: center;
+    clear: both;
+ }
+
+ footer {
+    background-color: #a59c96;
+    font-size: 0.9em;
+    text-align: center;
+    color: #000000;
+    padding: 16px;
+    margin-top: 32px;
+ }
+
+ p:has(footer a:hover) {
+    color: #000000;
+    background-color: #fff;
+ }
+ 
+ .main-nav ul li.active a {
+    border-bottom: 3px solid #32312f;
+ }
+
+  .hamburger{
+    display: none;
+ }
+
+ form{
+    display: flex;
+ }
+
+ fieldset{
+    display: flex;
+    flex-wrap: wrap;
+    margin-top: auto;
+    margin-bottom: auto;
+    margin-left: auto;
+    margin-right: auto;
+    width: 92%;
+    border:solid 3px #7f869a;
+    border-radius: 5px;
+ }
+
+ legend {
+    padding: 5px;
+    font-size: medium;
+    word-spacing: 4px;
+ }
+
+input {
+    display: block;
+    width: 95%;
+    padding: 10px;
+    margin-top: 0;
+    margin-bottom: 0;
+    margin-left: 5px;
+    margin-right: 5px;
+    border: solid 1px dodgerblue;
+}
+
+textarea {
+    display: block;
+    width: 95%;
+    padding: 10px;
+    margin-top: 0;
+    margin-bottom: 0;
+    margin-left: 5px;
+    margin-right: 5px;
+    border: solid 1px dodgerblue;
+}
+
+label {
+    display: block;
+    width: 100%;
+    margin: 1%; 
+}
+
+.contactSubmit{
+    background-color: #B8195A;
+    color: #fff;
+    margin-top: 2%;
+    margin-bottom: 2%;
+    margin-left: 40%;
+    margin-right: 40%;
+    padding-top: 6px;
+    padding-bottom: 6px;
+    padding-left: 10px;
+    padding-right: 10px;
+    font-weight: 700;
+    font-size: 16px;
+    border: 2px solid #B8195A;
+    min-width: 150px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+ @media only screen and (max-width: 786px){
+    header h1{
+        display: inline-block;
+        line-height: 50%;
+    }
+    header{
+        height: 18vh;
+    }
+    .main-nav ul li{
+        display: block;
+        padding: 10px;
+        width: 70%;
+        font-size: small;
+        margin: 0 auto;
+        box-sizing: border-box;
+    }
+    #wrapper{
+        position: relative;
+    }
+    .main-nav{
+        position: absolute;
+        right: 10px;
+        top: 20px;
+    }
+    .services{
+        width: 92%;
+        background-color: white;
+        padding: 24px 11px;
+        margin: auto auto 20px 15px;
+        border-radius: 20px;
+        box-sizing: border-box;
+    }
+
+    .hamburger{
+    display: block;
+    position: absolute;
+    top: 16px;
+    right: 24px;
+    padding: 8px;
+    background-color: #7f869a;
+    opacity: 0.8;
+    border: none;
+    cursor: pointer;
+    z-index: 10;
+    }
+    
+    .main-nav ul{
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    height: 0;
+    overflow: hidden;
+    transition: height 0.3s ease;
+    }
+
+    nav.main-nav ul.shownav{
+        height: 300px;
+    }
+    
+ }
+
+ .dateColour{
+    color: dodgerblue;
+ }
+
+ .newPara{
+    color: dodgerblue;
+ }

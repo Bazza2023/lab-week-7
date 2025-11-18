@@ -1,0 +1,54 @@
+ <!DOCTYPE html>
+  <html lang="en">
+  <head>
+        <title>Norwich Yoga Studio: Contact Page</title>
+
+      <meta charset="UTF-8">
+      <meta name="author" content="Luke Barrett">
+      <meta name="description" content="Norwich Yoga Studio">
+      <meta name="viewport" content="width=device-width, initial-scale=1">
+      <link rel="stylesheet" href="yoga.css">
+      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+      <script src="scripts/app.js" defer></script>  
+  </head>
+  <body>
+    <div id="wrapper">
+        <header>
+            <h1>Norwich Yoga Studio</h1>
+               <a class="hamburger"><i class="fa fa-bars"></i></a>
+        </header> 
+        <nav class="main-nav">
+            <ul> 
+               <li><a href ="index.html">Home</a></li>
+               <li><a href ="classes.html">Classes</a></li>
+               <li><a href ="Schedule.html">schedule</a></li>
+               <li class="active"><a href = "contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </div>
+        <main>  
+            <h3>Contact Norwich Yoga Studio</h3>
+            <section>
+                <form id="my form" method = "post" action = "#">
+                  <fieldset>
+                      <legend>Contact Form</legend>
+                      <label for="name">Name: *</label>
+                      <input type="text" id="name" name="name" required>
+                      <label for="email">Email: *</label>
+                      <input type="email" id="email" name="email" required>
+                      <label for="message">Submit: *</label>
+                      <textarea id="message" name="message" rows="5" required></textarea>
+                      <input class="contactSubmit" type="submit" value="Send Message">
+                      <p class="confirmMessage">* Required Field</p>
+                  </fieldset>
+                </form>
+            </section>
+        </main>
+                <footer>
+                    <p>Copyright © 2025
+                       Norwich Yoga Studio</p>
+                    <p> <a href = "mailto:someone@example.com">Send email</a></p>
+                </footer>
+  </body>
+</html>
+
